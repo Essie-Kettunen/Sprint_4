@@ -12,7 +12,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 public class MainPage {
 
     private final WebDriver driver;
-    private static final String PAGE_URL = "https://praktikum-services.ru";
+    private static final String PAGE_URL = "https://qa-scooter.praktikum-services.ru";
 
     // Кнопка закрытия баннера с куками
     private final By cookieButton = By.id("rcc-confirm-button");
